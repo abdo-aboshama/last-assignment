@@ -4,8 +4,8 @@
 
 ## Live Site & Repository
 
-- **Live URL:** `https://USERNAME.github.io/REPO-NAME/`
-- **Repository:** `https://github.com/USERNAME/REPO-NAME`
+- **Live URL:** `https://abdo-aboshama.github.io/last-assignment/`
+- **Repository:** `https://github.com/abdo-aboshama/last-assignment.git`
 
 ## Pages
 
