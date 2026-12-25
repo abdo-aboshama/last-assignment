@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>كتالوج المنتجات | ABDOMART</title>
+    <meta name="description" content="تصفح وابحث في تشكيلتنا من اللوحات، الحساسات، ووحدات الطاقة لجميع مشاريعك الإلكترونية." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span><span>ABDOMART</span></a>
+            <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" data-menu-toggle>☰</button>
+            <nav class="site-nav" aria-label="التنقل الرئيسي" data-nav>
+                <a class="nav-link" href="index.html">الرئيسية</a>
+                <a class="nav-link is-active" href="catalog.html" aria-current="page">المنتجات</a>
+                <a class="nav-link" href="product.html">تفاصيل منتج</a>
+                <a class="nav-link" href="cart.html">السلة</a>
+                <a class="nav-link" href="checkout.html">إتمام الطلب</a>
+            </nav>
+            <div class="nav-actions">
+                <a class="pill-badge" href="cart.html" title="سلة المشتريات">🛒 <span data-cart-count>0</span></a>
+                <button class="icon-btn" type="button" data-theme-toggle aria-label="تبديل الوضع الليلي">🌙</button>
+            </div>
+        </div>
+    </header>
+    <main class="section">
+        <div class="container">
+            <span class="eyebrow">المتجر</span>
+            <h1>كتالوج المكونات الإلكترونية</h1>
+            <p style="color: var(--text-muted); max-width: 60ch;">ابحث بكلمة مفتاحية أو اختر القسم لتصفية المنتجات وإضافتها للسلة مباشرة.</p>
+            <div class="card" style="margin: 1.5rem 0; gap: 1rem;">
+                <input type="search" id="productSearch" class="form-input" placeholder="ابحث عن: ESP32, حساس, باور, مالتيميتر..." aria-label="بحث في المنتجات" />
+                <div class="tabs-bar" style="margin-top: 0.5rem;" id="catFilter">
+                    <button class="tab-btn is-active" data-cat="all">الكل</button>
+                    <button class="tab-btn" data-cat="boards">لوحات تطوير</button>
+                    <button class="tab-btn" data-cat="sensors">حساسات</button>
+                    <button class="tab-btn" data-cat="power">الطاقة والاختبار</button>
+                </div>
+            </div>
+            <div class="cards-grid" id="productsGrid"></div>
+            <p id="noResults" style="display: none; text-align: center; color: var(--text-muted); padding: 3rem 0;">لا توجد منتجات مطابقة للبحث.</p>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-wrap">
+            <p>ABDOMART — Front-End (HTML / CSS / JS).</p>
+            <div class="footer-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="catalog.html">المنتجات</a>
+                <a href="product.html">تفاصيل منتج</a>
+                <a href="cart.html">السلة</a>
+                <a href="checkout.html">إتمام الطلب</a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/catalog.js"></script>
+</body>
+</html>

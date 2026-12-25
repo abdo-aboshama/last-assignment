@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ABDOMART | متجر الكترونيات</title>
+    <meta name="description" content="متجر Front-End لقطع الإلكترونيات، الحساسات، وأدوات التطوير مع سلة محفوظة وتجربة متجاوبة." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span><span>ABDOMART</span></a>
+            <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" data-menu-toggle>☰</button>
+            <nav class="site-nav" aria-label="التنقل الرئيسي" data-nav>
+                <a class="nav-link is-active" href="index.html" aria-current="page">الرئيسية</a>
+                <a class="nav-link" href="catalog.html">المنتجات</a>
+                <a class="nav-link" href="product.html">تفاصيل منتج</a>
+                <a class="nav-link" href="cart.html">السلة</a>
+                <a class="nav-link" href="checkout.html">إتمام الطلب</a>
+            </nav>
+            <div class="nav-actions">
+                <a class="pill-badge" href="cart.html" title="سلة المشتريات">🛒 <span data-cart-count>0</span></a>
+                <button class="icon-btn" type="button" data-theme-toggle aria-label="تبديل الوضع الليلي">🌙</button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <span class="eyebrow">إلكترونيات • لوحات تطوير • أدوات قياس</span>
+                    <h1>قطع إلكترونية واضحة لمشاريعك من أول سلك لحد التسليم</h1>
+                    <p>تشكيلة عملية من المتحكمات، الحساسات، ومصادر الطاقة بواجهة سريعة وسلة محفوظة في المتصفح.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="catalog.html">تصفح المنتجات</a>
+                        <a class="btn btn-secondary" href="cart.html">عرض السلة</a>
+                    </div>
+                </div>
+                <div class="hero-media card">
+                    <img src="images/hero-electronics.webp" alt="طاولة عمل عليها لوحات إلكترونية وأدوات فحص" />
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>الأقسام الأكثر طلبًا</h2>
+                    <a class="text-link" href="catalog.html">كل المنتجات ←</a>
+                </div>
+                <div class="cards-grid">
+                    <article class="card">
+                        <span class="tag tag-cyan">Boards</span>
+                        <h3>لوحات التطوير</h3>
+                        <p>وحدات تحكم لاسلكية وميكروكنترولر للنماذج الأولية.</p>
+                        <a class="text-link" href="catalog.html?cat=boards">تصفية القسم ←</a>
+                    </article>
+                    <article class="card">
+                        <span class="tag tag-violet">Sensors</span>
+                        <h3>الحساسات والوحدات</h3>
+                        <p>قياس الحرارة، المسافة، والحركة بدقة مناسبة للمعامل.</p>
+                        <a class="text-link" href="catalog.html?cat=sensors">تصفية القسم ←</a>
+                    </article>
+                    <article class="card">
+                        <span class="tag tag-ok">Power</span>
+                        <h3>الطاقة والاختبار</h3>
+                        <p>محولات، كابلات، وأدوات تنظيم جهد مستقرة.</p>
+                        <a class="text-link" href="catalog.html?cat=power">تصفية القسم ←</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-wrap">
+            <p>ABDOMART — Front-End (HTML / CSS / JS).</p>
+            <div class="footer-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="catalog.html">المنتجات</a>
+                <a href="product.html">تفاصيل منتج</a>
+                <a href="cart.html">السلة</a>
+                <a href="checkout.html">إتمام الطلب</a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

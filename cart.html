@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>سلة المشتريات | ABDOMART</title>
+    <meta name="description" content="راجع مشترياتك، عدّل الكميات أو احذف عناصر قبل الانتقال لإتمام الطلب." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span><span>ABDOMART</span></a>
+            <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" data-menu-toggle>☰</button>
+            <nav class="site-nav" aria-label="التنقل الرئيسي" data-nav>
+                <a class="nav-link" href="index.html">الرئيسية</a>
+                <a class="nav-link" href="catalog.html">المنتجات</a>
+                <a class="nav-link" href="product.html">تفاصيل منتج</a>
+                <a class="nav-link is-active" href="cart.html" aria-current="page">السلة</a>
+                <a class="nav-link" href="checkout.html">إتمام الطلب</a>
+            </nav>
+            <div class="nav-actions">
+                <a class="pill-badge" href="cart.html" title="سلة المشتريات">🛒 <span data-cart-count>0</span></a>
+                <button class="icon-btn" type="button" data-theme-toggle aria-label="تبديل الوضع الليلي">🌙</button>
+            </div>
+        </div>
+    </header>
+    <main class="section">
+        <div class="container" style="max-width: 820px;">
+            <span class="eyebrow">سلتك</span>
+            <h1>محتويات السلة</h1>
+            <div id="cartContent"></div>
+            <div class="card" id="cartSummary" style="margin-top: 1.5rem; display: none;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                    <strong style="font-size: 1.2rem;">الإجمالي الكلي:</strong>
+                    <span class="price" id="totalAmount" style="font-size: 1.4rem;">0 ج.م</span>
+                </div>
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <a href="checkout.html" class="btn btn-primary">الانتقال لإتمام الطلب ←</a>
+                    <button type="button" class="btn btn-secondary" id="clearCartBtn">تفريغ السلة</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-wrap">
+            <p>ABDOMART — Front-End (HTML / CSS / JS).</p>
+            <div class="footer-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="catalog.html">المنتجات</a>
+                <a href="product.html">تفاصيل منتج</a>
+                <a href="cart.html">السلة</a>
+                <a href="checkout.html">إتمام الطلب</a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

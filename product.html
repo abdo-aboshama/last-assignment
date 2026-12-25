@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تفاصيل المنتج | ABDOMART</title>
+    <meta name="description" content="عرض مواصفات وتفاصيل القطعة الإلكترونية مع إمكانية تحديد الكمية والإضافة للسلة." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span><span>ABDOMART</span></a>
+            <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" data-menu-toggle>☰</button>
+            <nav class="site-nav" aria-label="التنقل الرئيسي" data-nav>
+                <a class="nav-link" href="index.html">الرئيسية</a>
+                <a class="nav-link" href="catalog.html">المنتجات</a>
+                <a class="nav-link is-active" href="product.html" aria-current="page">تفاصيل منتج</a>
+                <a class="nav-link" href="cart.html">السلة</a>
+                <a class="nav-link" href="checkout.html">إتمام الطلب</a>
+            </nav>
+            <div class="nav-actions">
+                <a class="pill-badge" href="cart.html" title="سلة المشتريات">🛒 <span data-cart-count>0</span></a>
+                <button class="icon-btn" type="button" data-theme-toggle aria-label="تبديل الوضع الليلي">🌙</button>
+            </div>
+        </div>
+    </header>
+    <main class="section">
+        <div class="container" style="max-width: 960px;">
+            <div class="hero-grid" style="align-items: flex-start; gap: 2.5rem;">
+                <div class="card" style="padding: 0; overflow: hidden;">
+                    <img id="prodImage" src="images/prod-esp32.webp" alt="لوحة تطوير ESP32" style="width: 100%; height: auto;" />
+                </div>
+                <div>
+                        <span class="tag tag-cyan" id="prodTag">Boards</span>
+                        <h1 id="prodTitle" style="margin-top: 0.5rem; font-size: 2rem;">لوحة تطوير ESP32 WiFi + Bluetooth</h1>
+                        <p class="price" id="prodPrice" style="font-size: 1.6rem; margin: 0.8rem 0;">290 ج.م</p>
+                        <p id="prodDesc" style="color: var(--text-muted); margin-bottom: 1.5rem;">
+                            متحكم لاسلكي مدمج مثالي لمشاريع إنترنت الأشياء والتحكم عن بعد.
+                        </p>
+                    <div class="card" style="margin-bottom: 1.5rem; padding: 1rem;">
+                        <h4>المواصفات الفنية:</h4>
+                        <ul id="prodSpecs" style="padding-inline-start: 1.2rem; margin: 0.5rem 0; font-size: 0.95rem; color: var(--text-body);">
+                            <li>جهد التشغيل: 3.3V - 5V</li>
+                            <li>مناسب للنماذج الأولية والمعامل</li>
+                            <li>جاهز للتوصيل المباشر</li>
+                        </ul>
+                    </div>
+                    <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
+                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                            <label for="prodQty" style="font-weight: 600;">الكمية:</label>
+                            <input type="number" id="prodQty" class="form-input" value="1" min="1" max="10" style="width: 75px; text-align: center;" />
+                        </div>
+                        <button type="button" class="btn btn-primary" id="addToCartBtn">إضافة إلى السلة 🛒</button>
+                        <a href="catalog.html" class="btn btn-secondary">العودة للمنتجات</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-wrap">
+            <p>ABDOMART — Front-End (HTML / CSS / JS).</p>
+            <div class="footer-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="catalog.html">المنتجات</a>
+                <a href="product.html">تفاصيل منتج</a>
+                <a href="cart.html">السلة</a>
+                <a href="checkout.html">إتمام الطلب</a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/product.js"></script> 
+</body>
+</html>

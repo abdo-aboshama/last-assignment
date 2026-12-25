@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>إتمام الطلب | ABDOMART</title>
+    <meta name="description" content="أدخل بيانات الشحن والتواصل لإتمام طلبك مع تحقق فوري عبر JavaScript." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span><span>ABDOMART</span></a>
+            <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" data-menu-toggle>☰</button>
+            <nav class="site-nav" aria-label="التنقل الرئيسي" data-nav>
+                <a class="nav-link" href="index.html">الرئيسية</a>
+                <a class="nav-link" href="catalog.html">المنتجات</a>
+                <a class="nav-link" href="product.html">تفاصيل منتج</a>
+                <a class="nav-link" href="cart.html">السلة</a>
+                <a class="nav-link is-active" href="checkout.html" aria-current="page">إتمام الطلب</a>
+            </nav>
+            <div class="nav-actions">
+                <a class="pill-badge" href="cart.html" title="سلة المشتريات">🛒 <span data-cart-count>0</span></a>
+                <button class="icon-btn" type="button" data-theme-toggle aria-label="تبديل الوضع الليلي">🌙</button>
+            </div>
+        </div>
+    </header>
+    <main class="section">
+        <div class="container" style="max-width: 680px;">
+            <span class="eyebrow">الخطوة الأخيرة</span>
+            <h1>إتمام الطلب والشحن</h1>
+            <p style="color: var(--text-muted);">املأ البيانات التالية لإرسال طلبك.</p>
+            <form id="checkoutForm" class="card" novalidate>
+                <div class="form-group">
+                    <label class="form-label" for="fullName">الاسم الكامل</label>
+                    <input type="text" id="fullName" class="form-input" placeholder="الاسم الثنائي أو الثلاثي" />
+                    <small class="form-error" data-error="fullName"></small>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="email">البريد الإلكتروني</label>
+                    <input type="email" id="email" class="form-input" placeholder="name@example.com" />
+                    <small class="form-error" data-error="email"></small>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="phone">رقم الهاتف</label>
+                    <input type="tel" id="phone" class="form-input" placeholder="01xxxxxxxxx" />
+                    <small class="form-error" data-error="phone"></small>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="address">عنوان الشحن بالتفصيل</label>
+                    <input type="text" id="address" class="form-input" placeholder="المدينة، الحي، اسم الشارع، رقم المبنى" />
+                    <small class="form-error" data-error="address"></small>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="paymentMethod">طريقة الدفع</label>
+                    <select id="paymentMethod" class="form-select">
+                        <option value="">اختر طريقة الدفع</option>
+                        <option value="cod">الدفع عند الاستلام (COD)</option>
+                        <option value="instapay">InstaPay / محفظة إلكترونية</option>
+                    </select>
+                    <small class="form-error" data-error="paymentMethod"></small>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">تأكيد الطلب</button>
+                <div id="formSuccess" class="form-success" style="display: none;" role="status"></div>
+            </form>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-wrap">
+            <p>ABDOMART — Front-End (HTML / CSS / JS).</p>
+            <div class="footer-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="catalog.html">المنتجات</a>
+                <a href="product.html">تفاصيل منتج</a>
+                <a href="cart.html">السلة</a>
+                <a href="checkout.html">إتمام الطلب</a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+</html>
